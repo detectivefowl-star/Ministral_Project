@@ -1,0 +1,27 @@
+{
+  "source_file": "dialer-dispositionsamigos.csv",
+  "file_type": "csv",
+  "extracted_text": "Columns: Dialer, Total Calls, A, DAIR, DNC, DNQ, HANGUP, LBR, N, NI, NP, RAXFER, RI, SA, XFER\nDialer: 8.34 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[3 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.02 | SA: %)]} | XFER: _owner:null}\nDialer: 8.2 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[10 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.05 | SA: %)]} | XFER: _owner:null}\nDialer: 8.15 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[7 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.04 | SA: %)]} | XFER: _owner:null}\nDialer: 8.39 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[1 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.01 | SA: %)]} | XFER: _owner:null}\nDialer: 8.25 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[5 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.03 | SA: %)]} | XFER: _owner:null}\nDialer: 8.85 | Total Calls: %)]} | A: _owner:null} | DAIR: {\"key\":null | DNC: ref:null | DNQ: props:{\"children\":[2 | HANGUP: {\"type\":\"br\" | LBR: key:null | N: ref:null | NI: props:{} | NP: _owner:null} | RAXFER: ( | RI: 0.01 | SA: %)]} | XFER: _owner:null}",
+  "structured_data": {
+    "rows": 6,
+    "columns": 15,
+    "column_names": [
+      "Dialer",
+      "Total Calls",
+      "A",
+      "DAIR",
+      "DNC",
+      "DNQ",
+      "HANGUP",
+      "LBR",
+      "N",
+      "NI",
+      "NP",
+      "RAXFER",
+      "RI",
+      "SA",
+      "XFER"
+    ]
+  },
+  "tags": []
+}

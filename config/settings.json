@@ -1,0 +1,11 @@
+{
+  "project_name": "Local Campaign Intelligence System",
+  "raw_data_path": "C:/Ministral_Project/data/raw",
+  "processed_data_path": "C:/Ministral_Project/data/processed",
+  "embeddings_path": "C:/Ministral_Project/data/embeddings",
+  "output_path": "C:/Ministral_Project/outputs",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "ollama_model": "ministral",
+  "chunk_size": 800,
+  "chunk_overlap": 120
+}

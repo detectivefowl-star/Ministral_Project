@@ -1,0 +1,19 @@
+{
+  "source_file": "campaign_metadata_map.csv",
+  "file_type": "csv",
+  "extracted_text": "Columns: source_file, row_number, bot_name, accent, script_variant, campaign_name, notes\nsource_file: dialer-dispositionsamigos.csv | row_number: 1 | bot_name: BotA | accent: Texas | script_variant: Script_A | campaign_name: Amigos | notes: Opening variant A with warm pace\nsource_file: dialer-dispositionsamigos.csv | row_number: 2 | bot_name: BotA | accent: Texas | script_variant: Script_A | campaign_name: Amigos | notes: Same bot and accent second row\nsource_file: dialer-dispositionsamigos.csv | row_number: 3 | bot_name: BotB | accent: Georgia | script_variant: Script_B | campaign_name: Amigos | notes: Different bot with softer southern style\nsource_file: dialer-dispositionsamigos.csv | row_number: 4 | bot_name: BotB | accent: Georgia | script_variant: Script_B | campaign_name: Amigos | notes: Second row for BotB comparison\nsource_file: dialer-dispositionsamigos.csv | row_number: 5 | bot_name: BotC | accent: Neutral | script_variant: Script_C | campaign_name: Amigos | notes: Neutral accent test variant\nsource_file: dialer-dispositionsamigos.csv | row_number: 6 | bot_name: BotC | accent: Neutral | script_variant: Script_C | campaign_name: Amigos | notes: Second row for BotC comparison",
+  "structured_data": {
+    "rows": 6,
+    "columns": 7,
+    "column_names": [
+      "source_file",
+      "row_number",
+      "bot_name",
+      "accent",
+      "script_variant",
+      "campaign_name",
+      "notes"
+    ]
+  },
+  "tags": []
+}

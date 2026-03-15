@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.env
+
+# Training artifacts (adjust as needed)
+checkpoints/
+outputs/
+logs/
+*.pt
+*.bin
+*.safetensors
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

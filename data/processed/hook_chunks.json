@@ -1,0 +1,140 @@
+{
+  "total_chunks": 15,
+  "chunks": [
+    {
+      "chunk_id": "hook_chunk_1",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 1,
+      "hook_name": "Reassurance Hook",
+      "hook_family": "reassurance",
+      "text": "Hook Name: Reassurance Hook\nHook Family: reassurance\nPurpose: Reduce suspicion and help the prospect feel safe enough to remain engaged on the call.\nEmotional Effect: Calm, trust, reassurance\nPsychological Mechanism: Lowers resistance by framing the interaction as simple, manageable, and non-threatening.\nBest For: Skeptical prospects, older audiences, cautious first-contact calls, trust-sensitive campaigns\nAvoid When: The campaign depends on urgency, high energy, or a strongly assertive opening\nExample Opening: Hi, I’m reaching out regarding your current coverage or planning situation and wanted to quickly check one thing with you.\nExample Qualification Transition: To see whether this is relevant, can I ask a brief qualifying question?\nNotes: Best used with a soft tone, steady pace, and low-pressure delivery."
+    },
+    {
+      "chunk_id": "hook_chunk_2",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 2,
+      "hook_name": "Curiosity Hook",
+      "hook_family": "curiosity",
+      "text": "Hook Name: Curiosity Hook\nHook Family: curiosity\nPurpose: Spark enough interest that the prospect stays engaged for the next line and qualification step.\nEmotional Effect: Interest, intrigue, attentiveness\nPsychological Mechanism: Opens a mental loop by implying there may be something relevant or worth checking.\nBest For: Cold calls, short attention span audiences, early engagement moments, campaigns needing a softer lead-in\nAvoid When: The wording becomes too vague, overly mysterious, or sounds manipulative\nExample Opening: Hi, I’m calling because there may be something worth checking regarding your current situation.\nExample Qualification Transition: Just to see whether it applies, can I ask a brief qualifying question?\nNotes: Keep it clear and grounded so curiosity feels natural rather than suspicious."
+    },
+    {
+      "chunk_id": "hook_chunk_3",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 3,
+      "hook_name": "Quick Review Hook",
+      "hook_family": "quick review",
+      "text": "Hook Name: Quick Review Hook\nHook Family: quick review\nPurpose: Make the call sound brief, easy, and low effort so the prospect is more willing to respond.\nEmotional Effect: Relief, ease, low pressure\nPsychological Mechanism: Reduces friction by making the request feel small, simple, and easy to complete.\nBest For: Busy prospects, first-contact qualification calls, campaigns where brevity improves engagement\nAvoid When: The call already sounds rushed, abrupt, or overly mechanical\nExample Opening: Hi, this is just a quick review call regarding your current coverage or planning situation.\nExample Qualification Transition: I only need to ask one brief question to see whether this applies.\nNotes: Works best when delivered naturally and not too fast."
+    },
+    {
+      "chunk_id": "hook_chunk_4",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 4,
+      "hook_name": "Missed-Benefit Awareness Hook",
+      "hook_family": "missed-benefit awareness",
+      "text": "Hook Name: Missed-Benefit Awareness Hook\nHook Family: missed-benefit awareness\nPurpose: Encourage attention by suggesting the prospect may be overlooking something relevant or worthwhile.\nEmotional Effect: Concern, alertness, fear of missing out\nPsychological Mechanism: Activates loss aversion by implying there may be value in reviewing their situation.\nBest For: Benefit review campaigns, transfer-focused qualification, cases where review language is supported by the campaign\nAvoid When: The campaign cannot support any implication of overlooked value or possible benefit review\nExample Opening: Hi, I’m calling because some people do not realize when it may be worth reviewing their current situation.\nExample Qualification Transition: I just wanted to check first, can I ask a brief qualifying question?\nNotes: Keep the wording subtle, compliant, and non-exaggerated."
+    },
+    {
+      "chunk_id": "hook_chunk_5",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 5,
+      "hook_name": "Simple Eligibility Check Hook",
+      "hook_family": "simple eligibility check",
+      "text": "Hook Name: Simple Eligibility Check Hook\nHook Family: simple eligibility check\nPurpose: Reach the qualification point clearly and directly without adding unnecessary complexity.\nEmotional Effect: Clarity, directness, ease\nPsychological Mechanism: Reduces confusion by framing the call as a straightforward qualification step.\nBest For: Broad outbound testing, simple campaigns, baseline comparison hooks, clear first-pass qualification\nAvoid When: The campaign performs better with a warmer, more emotional, or more curiosity-driven opener\nExample Opening: Hi, I’m calling to do a quick eligibility check.\nExample Qualification Transition: Can I ask a brief question to confirm whether this may be relevant to you?\nNotes: Strong baseline hook for A/B testing against softer or more emotional variants."
+    },
+    {
+      "chunk_id": "hook_chunk_6",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 6,
+      "hook_name": "Trust-Building Hook",
+      "hook_family": "trust-building",
+      "text": "Hook Name: Trust-Building Hook\nHook Family: trust-building\nPurpose: Establish immediate credibility and reduce hesitation early in the call.\nEmotional Effect: Confidence, safety, openness\nPsychological Mechanism: Builds perceived legitimacy through calm, grounded phrasing.\nBest For: Skeptical prospects, credibility-sensitive campaigns, colder call lists\nAvoid When: The wording starts sounding too formal, corporate, or defensive\nExample Opening: Hi, I’m reaching out regarding your current situation and just wanted to confirm a quick detail with you.\nExample Qualification Transition: Can I ask one brief question to see whether this is relevant?\nNotes: Keep the tone steady, human, and low-pressure."
+    },
+    {
+      "chunk_id": "hook_chunk_7",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 7,
+      "hook_name": "Empathy-Led Hook",
+      "hook_family": "empathy-led",
+      "text": "Hook Name: Empathy-Led Hook\nHook Family: empathy-led\nPurpose: Make the opening feel understanding and human before moving into qualification.\nEmotional Effect: Comfort, warmth, rapport\nPsychological Mechanism: Lowers resistance by signaling understanding rather than pressure.\nBest For: Older audiences, cautious prospects, campaigns where warmth helps engagement\nAvoid When: It becomes overly apologetic or too soft to move the call forward\nExample Opening: Hi, I know people get a lot of calls, so I’ll keep this brief regarding your current situation.\nExample Qualification Transition: I just wanted to check whether I can ask one quick qualifying question.\nNotes: Best when used with calm pacing and a natural tone."
+    },
+    {
+      "chunk_id": "hook_chunk_8",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 8,
+      "hook_name": "Soft Urgency Hook",
+      "hook_family": "soft urgency",
+      "text": "Hook Name: Soft Urgency Hook\nHook Family: soft urgency\nPurpose: Encourage attention without sounding aggressive or alarmist.\nEmotional Effect: Mild urgency, attentiveness, relevance\nPsychological Mechanism: Increases focus by implying timely relevance without pressure.\nBest For: Time-sensitive campaigns, review campaigns, transfer-oriented openings\nAvoid When: The campaign cannot support a time-linked implication\nExample Opening: Hi, I’m calling because it may be worth checking your situation sooner rather than later.\nExample Qualification Transition: To see whether this is relevant, can I ask a brief qualifying question?\nNotes: Keep urgency light and compliant."
+    },
+    {
+      "chunk_id": "hook_chunk_9",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 9,
+      "hook_name": "Local Relevance Hook",
+      "hook_family": "local relevance",
+      "text": "Hook Name: Local Relevance Hook\nHook Family: local relevance\nPurpose: Make the call feel more immediately relevant by tying it to the prospect’s area or state.\nEmotional Effect: Familiarity, relevance, attention\nPsychological Mechanism: Increases engagement by making the call feel closer to the prospect’s situation.\nBest For: State-based campaigns, area-targeted outreach, localized call lists\nAvoid When: Local relevance is not actually supported by the campaign material\nExample Opening: Hi, I’m reaching out regarding reviews or updates for people in your area.\nExample Qualification Transition: I just wanted to see whether this may apply, so can I ask a brief question?\nNotes: Use only when location relevance is genuinely supported."
+    },
+    {
+      "chunk_id": "hook_chunk_10",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 10,
+      "hook_name": "Record Check Hook",
+      "hook_family": "record check",
+      "text": "Hook Name: Record Check Hook\nHook Family: record check\nPurpose: Make the call feel like a simple confirmation of existing information.\nEmotional Effect: Order, normality, ease\nPsychological Mechanism: Reduces resistance by framing the ask as a routine records check.\nBest For: Verification-style campaigns, qualification-first openings, low-pressure scripts\nAvoid When: It sounds too bureaucratic, official, or intrusive\nExample Opening: Hi, I’m calling to do a quick check on the information we currently have.\nExample Qualification Transition: Can I confirm one brief detail to see whether this is still accurate?\nNotes: Keep it routine, not overly formal."
+    },
+    {
+      "chunk_id": "hook_chunk_11",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 11,
+      "hook_name": "Benefit Discovery Hook",
+      "hook_family": "benefit discovery",
+      "text": "Hook Name: Benefit Discovery Hook\nHook Family: benefit discovery\nPurpose: Encourage engagement by hinting there may be something useful worth checking.\nEmotional Effect: Interest, curiosity, possibility\nPsychological Mechanism: Creates attention through the possibility of relevant value.\nBest For: Review campaigns, transfer-focused calls, curiosity-led qualification\nAvoid When: It implies unsupported benefits, savings, or guaranteed outcomes\nExample Opening: Hi, I’m calling because it may be worth checking whether your current situation lines up with what may be available to you.\nExample Qualification Transition: First, can I ask a brief question to see whether this is relevant?\nNotes: Keep this subtle and never overpromise."
+    },
+    {
+      "chunk_id": "hook_chunk_12",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 12,
+      "hook_name": "Conversational Check-In Hook",
+      "hook_family": "conversational check-in",
+      "text": "Hook Name: Conversational Check-In Hook\nHook Family: conversational check-in\nPurpose: Make the opening feel casual, human, and easy to respond to.\nEmotional Effect: Ease, familiarity, openness\nPsychological Mechanism: Lowers friction by sounding more like a normal conversation than a sales approach.\nBest For: Natural-sounding campaigns, softer call styles, warmer first contact\nAvoid When: The tone becomes too vague and loses direction\nExample Opening: Hi, just reaching out for a quick check regarding your current situation.\nExample Qualification Transition: Can I ask a brief question to see whether this may apply?\nNotes: Keep it simple and natural."
+    },
+    {
+      "chunk_id": "hook_chunk_13",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 13,
+      "hook_name": "Status Check Hook",
+      "hook_family": "status check",
+      "text": "Hook Name: Status Check Hook\nHook Family: status check\nPurpose: Frame the call as a quick confirmation of the prospect’s current status.\nEmotional Effect: Clarity, routine, ease\nPsychological Mechanism: Makes the question feel normal and low-risk.\nBest For: Straightforward qualification campaigns, baseline openers, low-complexity outreach\nAvoid When: The campaign needs more warmth, persuasion, or intrigue up front\nExample Opening: Hi, I’m calling to do a quick status check on your current situation.\nExample Qualification Transition: Can I confirm one brief detail to see whether this is still relevant?\nNotes: Useful as a clean comparison hook."
+    },
+    {
+      "chunk_id": "hook_chunk_14",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 14,
+      "hook_name": "Low-Pressure Assistance Hook",
+      "hook_family": "low-pressure assistance",
+      "text": "Hook Name: Low-Pressure Assistance Hook\nHook Family: low-pressure assistance\nPurpose: Position the call as helpful rather than forceful or sales-driven.\nEmotional Effect: Relief, comfort, willingness\nPsychological Mechanism: Reduces pressure by framing the interaction as light-touch assistance.\nBest For: Hesitant prospects, trust-sensitive campaigns, softer transfer openings\nAvoid When: A stronger, faster-moving opening is needed\nExample Opening: Hi, I’m just reaching out to help make sure your situation is being looked at correctly.\nExample Qualification Transition: Can I ask a brief question so I can point this the right way?\nNotes: Should feel supportive, not needy."
+    },
+    {
+      "chunk_id": "hook_chunk_15",
+      "source_file": "Hook Library.docx",
+      "file_type": "docx",
+      "chunk_index": 15,
+      "hook_name": "Value-Preview Hook",
+      "hook_family": "value-preview",
+      "text": "Hook Name: Value-Preview Hook\nHook Family: value-preview\nPurpose: Suggest there may be a useful reason to continue the conversation without making hard claims.\nEmotional Effect: Interest, possibility, attention\nPsychological Mechanism: Encourages engagement by previewing potential relevance or usefulness.\nBest For: Early engagement, review-style campaigns, curiosity plus relevance\nAvoid When: The wording starts implying guaranteed savings, approvals, or unsupported value\nExample Opening: Hi, I’m calling because there may be something useful to review about your current situation.\nExample Qualification Transition: Before I go further, can I ask one quick qualifying question?\nNotes: Keep the value suggestion light and compliant."
+    }
+  ]
+}

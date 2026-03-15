@@ -1,0 +1,7 @@
+source_file,row_number,bot_name,accent,script_variant,campaign_name,notes
+dialer-dispositionsamigos.csv,1,BotA,Texas,Script_A,Amigos,Opening variant A with warm pace
+dialer-dispositionsamigos.csv,2,BotA,Texas,Script_A,Amigos,Same bot and accent second row
+dialer-dispositionsamigos.csv,3,BotB,Georgia,Script_B,Amigos,Different bot with softer southern style
+dialer-dispositionsamigos.csv,4,BotB,Georgia,Script_B,Amigos,Second row for BotB comparison
+dialer-dispositionsamigos.csv,5,BotC,Neutral,Script_C,Amigos,Neutral accent test variant
+dialer-dispositionsamigos.csv,6,BotC,Neutral,Script_C,Amigos,Second row for BotC comparison
